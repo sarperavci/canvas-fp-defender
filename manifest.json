@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Canvas Fingerprint Defender",
+  "version": "1.0.0",
+  "description": "Adds deterministic per-profile noise to canvas API calls to prevent fingerprinting without breaking visual output.",
+
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content_script.js"],
+      "run_at": "document_start",
+      "world": "MAIN",
+      "all_frames": true
+    }
+  ]
+}
